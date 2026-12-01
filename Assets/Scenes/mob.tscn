@@ -20,4 +20,13 @@ modulate = Color(0.99938494, 0.18148676, 0.21859282, 1)
 texture = ExtResource("1_7vmr6")
 
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=2082533856]
+visible = false
 shape = SubResource("CircleShape2D_ufln5")
+
+[node name="HitPoints" type="ProgressBar" parent="." unique_id=1280936764]
+offset_left = -69.0
+offset_top = 66.0
+offset_right = 69.0
+offset_bottom = 82.0
+theme_override_colors/font_color = Color(0.9799383, 0.14339074, 0.11331687, 1)
+show_percentage = false
