@@ -2,8 +2,8 @@ extends Node2D
 
 @export var mob_scene : PackedScene
 
-@export var min_spawn_distance: float = 600.0
-@export var max_spawn_distance: float = 900.0
+@export var min_spawn_distance: float = 900.0
+@export var max_spawn_distance: float = 1200.0
 
 func _on_timer_timeout() -> void:
 	var mob = mob_scene.instantiate()
