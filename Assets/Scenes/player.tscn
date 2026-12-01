@@ -2,15 +2,14 @@
 
 [ext_resource type="Texture2D" uid="uid://dp15kxng425gl" path="res://icon.svg" id="1_6cd4h"]
 [ext_resource type="Script" uid="uid://mvjsyyeq7vm3" path="res://Assets/Scripts/player_controls.gd" id="1_7dd06"]
+[ext_resource type="Script" uid="uid://b5dhyicsp76b3" path="res://Assets/Scripts/mob_spawner.gd" id="3_38rej"]
+[ext_resource type="PackedScene" uid="uid://c8mwpoibv8jlb" path="res://Assets/Scenes/mob.tscn" id="4_t1xgp"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_7dd06"]
-size = Vector2(118, 118)
+[sub_resource type="CircleShape2D" id="CircleShape2D_7dd06"]
+radius = 54.451813
 
 [node name="Player" type="CharacterBody2D" unique_id=1477115377]
 script = ExtResource("1_7dd06")
-
-[node name="Camera2D" type="Camera2D" parent="." unique_id=2007582375]
-zoom = Vector2(0.5, 0.5)
 
 [node name="PlayerAnimation" type="Node2D" parent="." unique_id=1023410745]
 
@@ -20,4 +19,18 @@ zoom = Vector2(0.5, 0.5)
 texture = ExtResource("1_6cd4h")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=135434149]
-shape = SubResource("RectangleShape2D_7dd06")
+visible = false
+shape = SubResource("CircleShape2D_7dd06")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=2007582375]
+zoom = Vector2(0.5, 0.5)
+
+[node name="MobSpawner" type="Node2D" parent="." unique_id=629326758]
+script = ExtResource("3_38rej")
+mob_scene = ExtResource("4_t1xgp")
+
+[node name="Timer" type="Timer" parent="MobSpawner" unique_id=1959663214]
+wait_time = 0.5
+autostart = true
+
+[connection signal="timeout" from="MobSpawner/Timer" to="MobSpawner" method="_on_timer_timeout"]

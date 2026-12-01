@@ -24,6 +24,7 @@ region_enabled = true
 region_rect = Rect2(0, 0, 4000, 4000)
 
 [node name="Player" parent="Main Scene" unique_id=1477115377 instance=ExtResource("1_nbu75")]
+z_index = 1
 
 [node name="UI" type="Control" parent="." unique_id=110211270]
 layout_mode = 3
