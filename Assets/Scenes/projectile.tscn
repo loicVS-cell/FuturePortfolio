@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://c1rgefu6kwkmd"]
+
+[ext_resource type="Script" uid="uid://cwqbi7wbo0362" path="res://Assets/Scripts/Skills/projectile.gd" id="1_ca7f4"]
+[ext_resource type="Texture2D" uid="uid://dbe6njbxnffie" path="res://Assets/Sprites/Laser Sprites/01.png" id="1_ijbig"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ijbig"]
+radius = 11.0
+
+[node name="Projectile" type="Area2D" unique_id=1978037239]
+script = ExtResource("1_ca7f4")
+
+[node name="ProjectileAnimation" type="Node2D" parent="." unique_id=1831210065]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="ProjectileAnimation" unique_id=477144451]
+
+[node name="Sprite2D" type="Sprite2D" parent="ProjectileAnimation" unique_id=1506157152]
+texture = ExtResource("1_ijbig")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1227652913]
+shape = SubResource("CircleShape2D_ijbig")
