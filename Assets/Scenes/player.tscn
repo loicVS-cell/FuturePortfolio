@@ -5,7 +5,7 @@
 [ext_resource type="Script" uid="uid://b3csnwxrhl7pa" path="res://Assets/Scripts/Skills/skill.gd" id="3_23lac"]
 [ext_resource type="Script" uid="uid://b5dhyicsp76b3" path="res://Assets/Scripts/mob_spawner.gd" id="3_38rej"]
 [ext_resource type="PackedScene" uid="uid://c8mwpoibv8jlb" path="res://Assets/Scenes/mob.tscn" id="4_t1xgp"]
-[ext_resource type="Resource" uid="uid://d20c5kcyo417g" path="res://Assets/Data/Skills/test_skill_data.tres" id="4_w3t24"]
+[ext_resource type="Resource" uid="uid://en1fallv0dk4" path="res://Assets/Data/Skills/Projectiles/bullet_data.tres" id="4_w3t24"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_7dd06"]
 radius = 54.451813
