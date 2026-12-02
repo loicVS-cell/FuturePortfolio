@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://dp15kxng425gl" path="res://icon.svg" id="1_6cd4h"]
 [ext_resource type="Script" uid="uid://mvjsyyeq7vm3" path="res://Assets/Scripts/player_controls.gd" id="1_7dd06"]
+[ext_resource type="Script" uid="uid://b3csnwxrhl7pa" path="res://Assets/Scripts/skill.gd" id="3_23lac"]
 [ext_resource type="Script" uid="uid://b5dhyicsp76b3" path="res://Assets/Scripts/mob_spawner.gd" id="3_38rej"]
 [ext_resource type="PackedScene" uid="uid://c8mwpoibv8jlb" path="res://Assets/Scenes/mob.tscn" id="4_t1xgp"]
 
@@ -19,11 +20,15 @@ script = ExtResource("1_7dd06")
 texture = ExtResource("1_6cd4h")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=135434149]
-visible = false
 shape = SubResource("CircleShape2D_7dd06")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=2007582375]
 zoom = Vector2(0.5, 0.5)
+
+[node name="Skills" type="Node2D" parent="." unique_id=1943310353]
+script = ExtResource("3_23lac")
+
+[node name="Node2D" type="Node2D" parent="Skills" unique_id=1513427196]
 
 [node name="MobSpawner" type="Node2D" parent="." unique_id=629326758]
 script = ExtResource("3_38rej")
