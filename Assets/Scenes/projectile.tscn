@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c1rgefu6kwkmd"]
 
-[ext_resource type="Script" uid="uid://cwqbi7wbo0362" path="res://Assets/Scripts/Skills/projectile.gd" id="1_ca7f4"]
+[ext_resource type="Script" uid="uid://nvqh6x3uwlqn" path="res://Assets/Scripts/Skills/projectile.gd" id="1_ca7f4"]
 [ext_resource type="Texture2D" uid="uid://dbe6njbxnffie" path="res://Assets/Sprites/Laser Sprites/01.png" id="1_ijbig"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_ijbig"]

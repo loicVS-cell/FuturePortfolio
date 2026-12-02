@@ -1,7 +1,0 @@
-[gd_resource type="Resource" script_class="ProjectileSkillData" format=3 uid="uid://en1fallv0dk4"]
-
-[ext_resource type="Script" uid="uid://g57ued0i7tac" path="res://Assets/Scripts/Skills/projectile_skill_data.gd" id="1_1ovjw"]
-
-[resource]
-script = ExtResource("1_1ovjw")
-metadata/_custom_type_script = "uid://g57ued0i7tac"

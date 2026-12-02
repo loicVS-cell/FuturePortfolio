@@ -3,8 +3,6 @@ extends Node2D
 
 @export var data: SkillData
 #@onready var skill= Skill.new()
-
-
 var timer: Timer
 
 func _ready() -> void:

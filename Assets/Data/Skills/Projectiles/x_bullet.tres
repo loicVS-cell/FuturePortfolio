@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ProjectileSkillData" format=3 uid="uid://iyg85f8gl1np"]
+
+[ext_resource type="Script" uid="uid://g57ued0i7tac" path="res://Assets/Scripts/Skills/projectile_skill_data.gd" id="1_rv1xs"]
+[ext_resource type="PackedScene" uid="uid://c1rgefu6kwkmd" path="res://Assets/Scenes/projectile.tscn" id="2_rv1xs"]
+
+[resource]
+script = ExtResource("1_rv1xs")
+skill_name = "X Bullet"
+cooldown = 0.3
+damage = 2.0
+max_level = 5
+projectile_scene = ExtResource("2_rv1xs")
+projectile_speed = 500.0
+pierce = 1
+projectile_count = 1
+lifetime = 2.0
+metadata/_custom_type_script = "uid://g57ued0i7tac"

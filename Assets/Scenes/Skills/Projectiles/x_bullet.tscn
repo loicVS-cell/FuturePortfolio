@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://ca5e3myase8rb"]
+
+[ext_resource type="Texture2D" uid="uid://dbe6njbxnffie" path="res://Assets/Sprites/Laser Sprites/01.png" id="1_la08s"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ig2gu"]
+
+[node name="x_bullet" type="Area2D" unique_id=259483219]
+
+[node name="ProjectileAnimation" type="Node2D" parent="." unique_id=68847453]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="ProjectileAnimation" unique_id=539451473]
+
+[node name="Sprite2D" type="Sprite2D" parent="ProjectileAnimation" unique_id=1857295519]
+texture = ExtResource("1_la08s")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1565070521]
+shape = SubResource("CircleShape2D_ig2gu")
