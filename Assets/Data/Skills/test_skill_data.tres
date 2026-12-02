@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="SkillData" format=3 uid="uid://d20c5kcyo417g"]
+
+[ext_resource type="Script" uid="uid://hx0k4hw15v1g" path="res://Assets/Scripts/Skills/skill_data.gd" id="1_c2gub"]
+
+[resource]
+script = ExtResource("1_c2gub")
+skill_name = "TestShot"
+damage = 1.0
+metadata/_custom_type_script = "uid://hx0k4hw15v1g"

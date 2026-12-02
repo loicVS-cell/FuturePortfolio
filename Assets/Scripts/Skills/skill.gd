@@ -1,14 +1,15 @@
 class_name Skill
 extends Node2D
 
+@export var data: SkillData
 #@onready var skill= Skill.new()
-@export var cooldown: float = 1.0
+
 
 var timer: Timer
 
 func _ready() -> void:
 	timer = Timer.new()
-	timer.wait_time = cooldown
+	timer.wait_time = data.cooldown
 	timer.timeout.connect(activate)
 	add_child(timer)
 	timer.start()
@@ -18,4 +19,4 @@ func _ready() -> void:
 
 ## Every skill type will replace this with its own behavior
 func activate() -> void:
-	print("Skill activated!")
+	print(data.skill_name, " activated! Damage: ", data.damage)
