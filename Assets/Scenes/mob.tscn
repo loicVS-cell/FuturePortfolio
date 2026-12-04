@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://c8mwpoibv8jlb"]
 
 [ext_resource type="Texture2D" uid="uid://dp15kxng425gl" path="res://icon.svg" id="1_7vmr6"]
-[ext_resource type="Script" uid="uid://ch4udpa6f0has" path="res://Assets/Scripts/mob_movement.gd" id="1_ufln5"]
+[ext_resource type="Script" uid="uid://ch4udpa6f0has" path="res://Assets/Scripts/mob.gd" id="1_ufln5"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_ufln5"]
 radius = 60.827625
@@ -23,7 +23,8 @@ texture = ExtResource("1_7vmr6")
 visible = false
 shape = SubResource("CircleShape2D_ufln5")
 
-[node name="HitPoints" type="ProgressBar" parent="." unique_id=1280936764]
+[node name="HealthBar" type="ProgressBar" parent="." unique_id=1280936764]
+modulate = Color(1, 0, 0.18039216, 1)
 offset_left = -69.0
 offset_top = 66.0
 offset_right = 69.0

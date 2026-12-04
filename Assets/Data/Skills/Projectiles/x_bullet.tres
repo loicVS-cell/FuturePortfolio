@@ -5,13 +5,10 @@
 
 [resource]
 script = ExtResource("1_rv1xs")
-skill_name = "X Bullet"
-cooldown = 0.3
-damage = 2.0
-max_level = 5
 projectile_scene = ExtResource("2_rv1xs")
 projectile_speed = 500.0
-pierce = 1
-projectile_count = 1
-lifetime = 2.0
+pierce = 0
+skill_name = "X Bullet"
+cooldown = 0.3
+damage = 1.0
 metadata/_custom_type_script = "uid://g57ued0i7tac"

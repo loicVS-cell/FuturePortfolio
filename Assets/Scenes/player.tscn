@@ -2,11 +2,10 @@
 
 [ext_resource type="Texture2D" uid="uid://dp15kxng425gl" path="res://icon.svg" id="1_6cd4h"]
 [ext_resource type="Script" uid="uid://mvjsyyeq7vm3" path="res://Assets/Scripts/player_controls.gd" id="1_7dd06"]
-[ext_resource type="Script" uid="uid://b3csnwxrhl7pa" path="res://Assets/Scripts/Skills/skill.gd" id="3_23lac"]
 [ext_resource type="Script" uid="uid://b5dhyicsp76b3" path="res://Assets/Scripts/mob_spawner.gd" id="3_38rej"]
+[ext_resource type="PackedScene" uid="uid://c8mwpoibv8jlb" path="res://Assets/Scenes/mob.tscn" id="4_t1xgp"]
 [ext_resource type="Script" uid="uid://dtww6pja1c40p" path="res://Assets/Scripts/Skills/projectile_skill.gd" id="6_xskill"]
 [ext_resource type="Resource" uid="uid://iyg85f8gl1np" path="res://Assets/Data/Skills/Projectiles/x_bullet.tres" id="7_xbullet"]
-[ext_resource type="PackedScene" uid="uid://c8mwpoibv8jlb" path="res://Assets/Scenes/mob.tscn" id="4_t1xgp"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_7dd06"]
 radius = 54.451813
@@ -29,7 +28,7 @@ zoom = Vector2(0.5, 0.5)
 
 [node name="Skills" type="Node2D" parent="." unique_id=1943310353]
 
-[node name="BulletSkill" type="Node2D" parent="Skills" unique_id=2109347865]
+[node name="x_bullet" type="Node2D" parent="Skills" unique_id=2109347865]
 script = ExtResource("6_xskill")
 data = ExtResource("7_xbullet")
 
